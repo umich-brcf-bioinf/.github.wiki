@@ -1,5 +1,6 @@
-# University of Michigan Bioinformatics Core
-![DNA](images/res_brcf_bioinformatics_dna_stock_blue.jpeg)
+bioinformatics@umich.edu
+
+![DNA](profile/res_brcf_bioinformatics_dna_stock_blue.jpeg)
 
 We help researchers identify and interpret patterns in RNA, DNA, and proteins by placing high-throuhgput data into a biologically meaningful context. This includes:
 
