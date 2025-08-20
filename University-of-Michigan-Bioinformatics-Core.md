@@ -145,7 +145,6 @@ Note:
 
 - [UM CoderSpaces "office hours"](https://datascience.isr.umich.edu/events/coderspaces/) and UM CoderSpaces Slack workspace. _(See "Useful Resources" section in CoderSpaces page for instructions on how to join and access the CoderSpaces Slack workspace.)_
 - [Advanced Research Computing](https://its.umich.edu/advanced-research-computing)
-
   - [Research Computing Package](https://its.umich.edu/advanced-research-computing/research-computing-package)
   - Upcoming [UM Advanced Research Computing workshops](https://ttc.iss.lsa.umich.edu/ttc/sessions/tag/hpc/)
   - Videos on [getting started with Great Lakes](https://www.mivideo.it.umich.edu/playlist/dedicated/1_rmm5rnp1/) (Requires UM login)
