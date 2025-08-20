@@ -34,7 +34,7 @@ Note:
 - Many Bothans died to bring us this information.
 -->
 
-<details id='expand-bulk-rna-seq-gene-expression'>
+<details name='expand-bulk-rna-seq-gene-expression'>
 <summary><a href='#user-content-expand-bulk-rna-seq-gene-expression'>Bulk RNA-Seq gene expression</a></summary>
 
 - Poly(A) selection, total RNA, miRNA, Ribo-Seq, long-read gene expression
