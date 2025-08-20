@@ -2,7 +2,7 @@ bioinformatics@umich.edu
 
 ![DNA](https://raw.githubusercontent.com/umich-brcf-bioinf/.github/refs/heads/main/profile/res_brcf_bioinformatics_dna_stock_blue.jpeg)
 
-We help researchers identify and interpret patterns in RNA, DNA, and proteins by placing high-throuhgput data into a biologically meaningful context. This includes:
+We help researchers identify and interpret patterns in RNA, DNA, and proteins by placing high-throughput data into a biologically meaningful context. This includes:
 
 - **Elaborating experimental design**
 - **Developing reproducible workflows**
@@ -13,13 +13,15 @@ We help researchers identify and interpret patterns in RNA, DNA, and proteins by
 - **Virtual, hands-on bioinformatics workshops** (see [current workshop schedule and descriptions](https://michmed.org/XYQwq))
 - **Recharge and percent-effort support models**
 
-## We would love to talk with you
+## Let's connect
 
 - See [our website](https://michmed.org/GqGzZ) for more information about the core staff.
 - Set up a [free consulation](https://docs.google.com/forms/d/e/1FAIpQLSepk7VqOl3xmBgkZybrl71VuQmKk3YmkgmpaBO4dD2hOtIh4w/viewform) to discuss your idea/project.
 - Send us an email at bioinformatics@umich.edu .
 
-## Bioinformatics analyses we support
+## Bioinformatics analyses
+
+(Not an exhaustive list!)
 
 <!-- 
 Note:
@@ -50,7 +52,7 @@ Note:
 <hr/>
 </details>
 
-<details id='expand-single-cellsingle-nuclei-analysis'>
+<details><a name='expand-single-cellsingle-nuclei-analysis'/>
 <summary><a href='#user-content-expand-single-cellsingle-nuclei-analysis'>Single-cell/single-nuclei analysis</a></summary>
  
 - scRNA-Seq/ snRNA-Seq gene expression: 3', 5', Flex
@@ -67,7 +69,7 @@ Note:
 <hr/>
 </details>
 
-<details id='expand-spatial-sequencing-analysis'>
+<details><a name='expand-spatial-sequencing-analysis'/>
 <summary><a href='#user-content-expand-spatial-sequencing-analysis'>Spatial sequencing analysis</a></summary>
  
 - Visium / Visium HD
@@ -79,7 +81,7 @@ Note:
 <hr/>
 </details>
 
-<details id='expand-epigenomic-analysis'>
+<details><a name='expand-epigenomic-analysis'/>
 <summary><a href='#user-content-expand-epigenomic-analysis'>Epigenomic analysis</a></summary>
  
 - DNA Methylation from WGBS/oxBS/EM-Seq, ERRBS/oxERRBS, long-reads
@@ -97,7 +99,7 @@ Note:
 <hr/>
 </details>
 
-<details id='expand-variant-identification-assembly'>
+<details><a name='expand-variant-identification-assembly'/>
 <summary><a href='#user-content-expand-variant-identification-assembly'>Variant identification / assembly</a></summary>
  
 - Variant identification / structural variation from WGS, exome, panel, long-reads
@@ -112,7 +114,7 @@ Note:
 <hr/>
 </details>
 
-<details id='expand-microbiome-analysis'>
+<details><a name='expand-microbiome-analysis'/>
 <summary><a href='#user-content-expand-microbiome-analysis'>Microbiome analysis</a></summary>
  
 - 16S amplicon
@@ -125,7 +127,7 @@ Note:
 <hr/>
 </details>
 
-<details id='expand-proteome-expression-analysis'>
+<details><a name='expand-proteome-expression-analysis'/>
 <summary><a href='#user-content-expand-proteome-expression-analysis'>Proteome expression analysis</a></summary>
  
 - Liquid Chromatography-Mass Spectrometry (label free, isobaric labeling/TMT, DIA)
