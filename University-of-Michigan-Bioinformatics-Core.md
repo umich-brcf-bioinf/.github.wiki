@@ -141,7 +141,7 @@ Note:
 </details>
 
 
-## Computational Resources at University of Michigan
+## Computational Resources at UM
 
 - [UM CoderSpaces "office hours"](https://datascience.isr.umich.edu/events/coderspaces/) and UM CoderSpaces Slack workspace. _(See "Useful Resources" section in CoderSpaces page for instructions on how to join and access the CoderSpaces Slack workspace.)_
 - [Advanced Research Computing](https://its.umich.edu/advanced-research-computing)
