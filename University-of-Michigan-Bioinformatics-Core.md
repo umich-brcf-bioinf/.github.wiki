@@ -2,6 +2,8 @@ bioinformatics@umich.edu
 
 ![DNA](https://raw.githubusercontent.com/umich-brcf-bioinf/.github/refs/heads/main/profile/res_brcf_bioinformatics_dna_stock_blue.jpeg)
 
+## What we do
+
 We help researchers identify and interpret patterns in RNA, DNA, and proteins by placing high-throughput data into a biologically meaningful context. This includes:
 
 - **Elaborating experimental design**
@@ -139,10 +141,11 @@ Note:
 </details>
 
 
-## Resources for computational research at University of Michigan
+## Computational Resources at University of Michigan
 
 - [UM CoderSpaces "office hours"](https://datascience.isr.umich.edu/events/coderspaces/) and UM CoderSpaces Slack workspace. _(See "Useful Resources" section in CoderSpaces page for instructions on how to join and access the CoderSpaces Slack workspace.)_
 - [Advanced Research Computing](https://its.umich.edu/advanced-research-computing)
+
   - [Research Computing Package](https://its.umich.edu/advanced-research-computing/research-computing-package)
   - Upcoming [UM Advanced Research Computing workshops](https://ttc.iss.lsa.umich.edu/ttc/sessions/tag/hpc/)
   - Videos on [getting started with Great Lakes](https://www.mivideo.it.umich.edu/playlist/dedicated/1_rmm5rnp1/) (Requires UM login)
