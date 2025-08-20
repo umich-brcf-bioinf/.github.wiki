@@ -1,4 +1,4 @@
-[Michigan Medicine website](https://michmed.org/GqGzZ)  |  [Request a free consultation](https://docs.google.com/forms/d/e/1FAIpQLSepk7VqOl3xmBgkZybrl71VuQmKk3YmkgmpaBO4dD2hOtIh4w/viewform)]  |  bioinformatics@umich.edu
+[Michigan Medicine website](https://michmed.org/GqGzZ) &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; [Request a free consultation](https://docs.google.com/forms/d/e/1FAIpQLSepk7VqOl3xmBgkZybrl71VuQmKk3YmkgmpaBO4dD2hOtIh4w/viewform) &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; [Upcoming workshops](https://michmed.org/XYQwq) &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; bioinformatics@umich.edu
 
 ![DNA](https://raw.githubusercontent.com/umich-brcf-bioinf/.github/refs/heads/main/profile/res_brcf_bioinformatics_dna_stock_blue.jpeg)
 
