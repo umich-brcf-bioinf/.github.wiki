@@ -21,11 +21,11 @@ We help researchers identify and interpret patterns in RNA, DNA, and proteins by
 
 ## Bioinformatics analyses
 
-(Not an exhaustive list!)
+(Note these are common analyses; this is not an exhaustive list.)
 
 <!-- 
 Note:
-- The <details> id attribute below provides a bookmark to expand the section from a URL. 
+- The <details> anchor id attribute below provides a bookmark to expand the section from a URL. 
 - Github will prefix this attribute with "user-content-" to avoid potential collisions 
   with Markdown generated HTML.
 - The <summary> line is linked to the preceding details@id (with the added prefix) which 
@@ -141,8 +141,8 @@ Note:
 
 ## Resources for computational research at University of Michigan
 
-- [UM CoderSpaces "office hours"](https://datascience.isr.umich.edu/events/coderspaces/){target="_blank"} and UM CoderSpaces Slack workspace. _(See "Useful Resources" section in CoderSpaces page for instructions on how to join and access the CoderSpaces Slack workspace.)_
-- [Advanced Research Computing](https://its.umich.edu/advanced-research-computing){target="_blank"}
-  - [Research Computing Package](https://its.umich.edu/advanced-research-computing/research-computing-package){target="_blank"}
-  - Upcoming [UM Advanced Research Computing workshops](https://ttc.iss.lsa.umich.edu/ttc/sessions/tag/hpc/){target="_blank"}
-  - Videos on [getting started with Great Lakes](https://www.mivideo.it.umich.edu/playlist/dedicated/1_rmm5rnp1/){target="_blank"} (Requires UM login)
+- [UM CoderSpaces "office hours"](https://datascience.isr.umich.edu/events/coderspaces/) and UM CoderSpaces Slack workspace. _(See "Useful Resources" section in CoderSpaces page for instructions on how to join and access the CoderSpaces Slack workspace.)_
+- [Advanced Research Computing](https://its.umich.edu/advanced-research-computing)
+  - [Research Computing Package](https://its.umich.edu/advanced-research-computing/research-computing-package)
+  - Upcoming [UM Advanced Research Computing workshops](https://ttc.iss.lsa.umich.edu/ttc/sessions/tag/hpc/)
+  - Videos on [getting started with Great Lakes](https://www.mivideo.it.umich.edu/playlist/dedicated/1_rmm5rnp1/) (Requires UM login)
