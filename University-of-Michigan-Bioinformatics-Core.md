@@ -1,4 +1,4 @@
-bioinformatics@umich.edu
+[Michigan Medicine website](https://michmed.org/GqGzZ) | [Request a free consultation] (https://docs.google.com/forms/d/e/1FAIpQLSepk7VqOl3xmBgkZybrl71VuQmKk3YmkgmpaBO4dD2hOtIh4w/viewform)] | bioinformatics@umich.edu
 
 ![DNA](https://raw.githubusercontent.com/umich-brcf-bioinf/.github/refs/heads/main/profile/res_brcf_bioinformatics_dna_stock_blue.jpeg)
 
@@ -18,7 +18,7 @@ We help researchers identify and interpret patterns in RNA, DNA, and proteins by
 ## Let's connect
 
 - See [our website](https://michmed.org/GqGzZ) for more information about the core staff.
-- Set up a [free consulation](https://docs.google.com/forms/d/e/1FAIpQLSepk7VqOl3xmBgkZybrl71VuQmKk3YmkgmpaBO4dD2hOtIh4w/viewform) to discuss your idea/project.
+- Set up a [free consultation](https://docs.google.com/forms/d/e/1FAIpQLSepk7VqOl3xmBgkZybrl71VuQmKk3YmkgmpaBO4dD2hOtIh4w/viewform) to discuss your idea/project.
 - Send us an email at bioinformatics@umich.edu .
 
 ## Bioinformatics analyses
