@@ -137,3 +137,12 @@ Note:
    - [Perseus](https://www.maxquant.org/perseus/) | [MSstats](https://www.bioconductor.org/packages/release/bioc/html/MSstats.html) | [STRING](https://string-db.org/) | | [iPathwayGuide](https://advaitabio.com/bioinformatics/ipathwayguide/) | [GSEA](https://www.gsea-msigdb.org/gsea/index.jsp) | [Olink Insight](https://olink.com/software/olink-insight) | [Olink Analyze](https://github.com/Olink-Proteomics/OlinkRPackage)
 <hr/>
 </details>
+
+
+## Resources for computational research at University of Michigan
+
+- [UM CoderSpaces "office hours"](https://datascience.isr.umich.edu/events/coderspaces/){target="_blank"} and UM CoderSpaces Slack workspace. _(See "Useful Resources" section in CoderSpaces page for instructions on how to join and access the CoderSpaces Slack workspace.)_
+- [Advanced Research Computing](https://its.umich.edu/advanced-research-computing){target="_blank"}
+  - [Research Computing Package](https://its.umich.edu/advanced-research-computing/research-computing-package){target="_blank"}
+  - Upcoming [UM Advanced Research Computing workshops](https://ttc.iss.lsa.umich.edu/ttc/sessions/tag/hpc/){target="_blank"}
+  - Videos on [getting started with Great Lakes](https://www.mivideo.it.umich.edu/playlist/dedicated/1_rmm5rnp1/){target="_blank"} (Requires UM login)
