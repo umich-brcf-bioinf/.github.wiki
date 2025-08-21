@@ -91,7 +91,7 @@ Note:
 - Histone profiling from ChIP-Seq / Cut & Run / Cut & Tag
 - Transcription factor binding from ChIP-Seq
 - EPIC-Array
-- Chromatin conformation from Hi-C, 3C, ChIA-PET
+- Chromatin conformation from Hi-C
 - biomodal evoC
 
 - Tools & Resources:
