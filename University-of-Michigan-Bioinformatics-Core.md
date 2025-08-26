@@ -41,13 +41,26 @@ Note:
 <details><a name='expand-bulk-rna-seq-gene-expression'/>
 <summary><a href='#user-content-expand-bulk-rna-seq-gene-expression'>Bulk RNA-Seq gene expression</a></summary>
 
+### Bulk RNA-Seq gene expression
+RNA-Seq is a mature, efficient, and relatively inexpensive approach to profiling the gene expression across whole transcriptomes. RNA-Seq can provides a molecular perspective on basic physiology, disease, tissue development, responses to intervention/perturbation. 
+
+#### The Core supports a range of RNA-Seq analyses:
+
 - Poly(A) selection, total RNA, miRNA, Ribo-Seq, long-read gene expression
 - Differential gene expression
 - Differential isoform expression, isoform switching
 - Allele specific expression 
 - Functional enrichment analysis (GO terms, KEGG pathways)
+
+#### Workflow
+
+- RNA-Seq analysis typically begins by transforming sequence data to gene counts/sample, then proceeds to differential expression, annotation, and often continues through functional analyses.
 - [Sample RNA-Seq analysis report](https://umich-brcf-bioinf.github.io/Watermelon/doc/SampleReport.html)
-- Tools & Resources:
+- An abstract workflow of RNA-Seq analysis:
+![RNA-Seq workflow](https://umich-brcf-bioinf.github.io/workshop-rnaseq-demystified/main/html/images/wayfinder/wayfinder-Wrap_up.png)
+
+
+#### Tools & Resources:
 
    - :mortar_board: [Workshop: RNA-Seq Demystified](https://medresearch.umich.edu/office-research/about-office-research/biomedical-research-core-facilities/bioinformatics-core/bioinformatics-workshops-training#rna-seq-demystified)
    - :bulb: Koch, Clarissa M et al. “A Beginner's Guide to Analysis of RNA Sequencing Data.” American journal of respiratory cell and molecular biology vol. 59,2 (2018): 145-157. doi:10.1165/rcmb.2017-0430TR. https://pmc.ncbi.nlm.nih.gov/articles/PMC6096346/
