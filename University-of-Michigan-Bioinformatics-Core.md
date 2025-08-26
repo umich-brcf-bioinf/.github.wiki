@@ -42,7 +42,7 @@ Note:
 <summary><a href='#user-content-expand-bulk-rna-seq-gene-expression'>Bulk RNA-Seq gene expression</a></summary>
 
 ### Bulk RNA-Seq gene expression
-RNA-Seq is a mature, efficient, and relatively inexpensive approach to profiling the gene expression across whole transcriptomes. RNA-Seq can provides a molecular perspective on basic physiology, disease, tissue development, responses to intervention/perturbation. 
+RNA-Seq is a mature, efficient, and relatively inexpensive approach to profiling the gene expression across whole transcriptomes. RNA-Seq and gene expression profiling provide a molecular perspective on basic physiology, disease, tissue development, and responses to intervention/perturbation. It is widely used in cancer genomics, developmental biology, neuroscience, and immunology to identify biomarkers, molecular subtypes, and disease mechanisms.
 
 #### The Core supports a range of RNA-Seq analyses:
 
