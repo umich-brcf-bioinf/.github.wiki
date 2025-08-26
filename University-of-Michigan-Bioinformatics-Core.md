@@ -49,8 +49,11 @@ Note:
 - [Sample RNA-Seq analysis report](https://umich-brcf-bioinf.github.io/Watermelon/doc/SampleReport.html)
 - Tools & Resources:
 
-   - [Workshop: RNA-Seq Demystified](https://medresearch.umich.edu/office-research/about-office-research/biomedical-research-core-facilities/bioinformatics-core/bioinformatics-workshops-training#rna-seq-demystified)
-   - [nf-core/rnaseq analysis pipeline](https://nf-co.re/rnaseq) | [DESeq2](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html) | [iPathwayGuide](https://advaitabio.com/bioinformatics/ipathwayguide/) | [WebGestalt](https://www.webgestalt.org/) | [GSEA](https://www.gsea-msigdb.org/gsea/index.jsp)
+   - :mortar_board: [Workshop: RNA-Seq Demystified](https://medresearch.umich.edu/office-research/about-office-research/biomedical-research-core-facilities/bioinformatics-core/bioinformatics-workshops-training#rna-seq-demystified)
+   - :bulb: Koch, Clarissa M et al. “A Beginner's Guide to Analysis of RNA Sequencing Data.” American journal of respiratory cell and molecular biology vol. 59,2 (2018): 145-157. doi:10.1165/rcmb.2017-0430TR. https://pmc.ncbi.nlm.nih.gov/articles/PMC6096346/
+   - :bulb: Chen, Jiung-Wen et al. “The hitchhikers' guide to RNA sequencing and functional analysis.” Briefings in bioinformatics vol. 24,1 (2023): bbac529. doi:10.1093/bib/bbac529 https://pubmed.ncbi.nlm.nih.gov/36617463/
+   - :bulb: StatQuest: A gentle introduction to RNA-seq. https://www.youtube.com/watch?v=tlf6wYJrwKY&t=923s
+   - :toolbox: [nf-core/rnaseq analysis pipeline](https://nf-co.re/rnaseq) | [DESeq2](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html) | [iPathwayGuide](https://advaitabio.com/bioinformatics/ipathwayguide/) | [WebGestalt](https://www.webgestalt.org/) | [GSEA](https://www.gsea-msigdb.org/gsea/index.jsp)
 <hr/>
 </details>
 
