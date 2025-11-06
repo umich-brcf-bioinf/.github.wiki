@@ -84,11 +84,7 @@ Review the [Reproducible Computing lesson plans](https://umich-brcf-bioinf.githu
 
 ## Computational Foundations
 
-An introduction to Unix/Bash and R/R-Studio.
-
-To be notified when registration opens, [join our mailing list.](https://mailchi.mp/umich.edu/brcf-bioinformatics-core)
-
-Prior coding/scripting experience is not required. 
+An introduction to Unix/Bash and R/R-Studio. Prior coding/scripting experience is not required. 
 
 By the end of the workshop, attendees will be able to:
 * Understand how to use a range of basic Bash commands, including techniques to view and manipulate files from the command line.
