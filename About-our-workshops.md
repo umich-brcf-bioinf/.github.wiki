@@ -125,6 +125,8 @@ Learn about the [RNA-Seq Demystified lesson plans](https://umich-brcf-bioinf.git
   * [RNA-Seq Demystified](https://umich-brcf-bioinf.github.io/workshop-rnaseq-demystified/release/html/) (2020)
   * [Computational Foundations](https://umich-brcf-bioinf.github.io/workshop-computational-foundations/release/html/) (2020)
 
+***
+
 ## Raymond Cavalcante
 ![](https://github.com/umich-brcf-bioinf/workshop-intro-single-cell/blob/main/html/images/headshots/headshot_rcavalca.jpg)
 * Raymond joined the Bioinformatics Core in 2017. He has been a lead instructor in 15 workshop sessions and participated in over 30 workshop sessions. Raymond has been a core contributor for many workshop curricula:
